@@ -9,3 +9,5 @@ Now the arrow keys should replicate movements across both instances.
 The sources are in the Assets folder and Fuse.cs contains the main stuff.
 
 Good luck, you can post questions on <a href="http://www.reddit.com/r/mmodev/comments/13sde2b/unity_tutorial/">Reddit</a>!
+
+Edit: Observe that his is just a hard coded example to get things started, you should obviously not hard code your assets to fdsa/rewq in the real game.
