@@ -8,6 +8,8 @@ Now the arrow keys should replicate movements across both instances.
 
 The sources are in the Assets folder and Fuse.cs contains the main stuff.
 
+If you want to see how it behaves with different latency you can change fuse.rupy.se (Sweden), to euro.fuse.binarytask.com, iowa.fuse.binarytask.com or asia.fuse.binarytask.com!
+
 Good luck, you can post questions on <a href="http://www.reddit.com/r/mmodev/comments/13sde2b/unity_tutorial/">Reddit</a>!
 
 Edit: Observe that his is just a hard coded example to get things started, you should obviously not hard code your assets to fdsa/rewq in the real game.
