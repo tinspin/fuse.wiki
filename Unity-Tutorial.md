@@ -1,0 +1,11 @@
+Here is a simple way to get into adding multiplayer support with Unity:
+
+First download <a href="move.rupy.se/file/Fuse.zip">Windows</a> or <a href="move.rupy.se/file/Fuse_linux.zip">Linux</a> project.
+
+Then launch two instances, login with rewq/rewq on one and fdsa/fdsa on the other.
+
+Now the arrow keys should replicate movements across both instances.
+
+The sources are in the Assets folder and Fuse.cs contains the main stuff.
+
+Good luck, you can post questions on https://www.reddit.com/r/mmodev/!
