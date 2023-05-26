@@ -1,6 +1,6 @@
 Here is a simple way to get into adding multiplayer support with Unity:
 
-First download <a href="move.rupy.se/file/Fuse.zip">Windows</a> or <a href="move.rupy.se/file/Fuse_linux.zip">Linux</a> project.
+First download <a href="http://move.rupy.se/file/Fuse.zip">Windows</a> or <a href="http://move.rupy.se/file/Fuse_linux.zip">Linux</a> project.
 
 Then launch two instances, login with rewq/rewq on one and fdsa/fdsa on the other.
 
