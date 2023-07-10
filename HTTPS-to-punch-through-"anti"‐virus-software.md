@@ -9,7 +9,7 @@ In the Fuse class, replace `push`/`pull`/`stream` instance variables with:
 
 Update the `Connect` and `Push` methods:
 
-`    private void Connect()`
+    `private void Connect()`
     `{`
         `this.first = true;`
         `this.pushClient = new TcpClient();`
