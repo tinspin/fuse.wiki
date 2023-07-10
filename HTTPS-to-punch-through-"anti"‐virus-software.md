@@ -2,10 +2,10 @@ PileOfJunkMail made a HTTPS proxy workaround for fuse:
 
 In the Fuse class, replace `push`/`pull`/`stream` instance variables with:
 
-`        private TcpClient pullClient;`
-`        private TcpClient pushClient;`
-`        private SslStream pullStream;`
-`        private SslStream pushStream;`
+`        private TcpClient pullClient;
+        private TcpClient pushClient;
+        private SslStream pullStream;
+        private SslStream pushStream;`
 
 Update the `Connect` and `Push` methods:
 
